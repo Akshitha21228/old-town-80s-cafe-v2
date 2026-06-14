@@ -1,0 +1,82 @@
+.guest-section {
+  padding: 80px 10%;
+  background: #faf7f2; /* light warm cafe background */
+  color: #222;
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  font-size: 52px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color:#c89b3c;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+/* GRID */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.review-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: left;
+  transition: 0.3s ease;
+  border: 1px solid #e8e1d9;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-color: #d9b38c;
+}
+
+/* HEADER */
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.review-header h3 {
+  font-size: 16px;
+  margin: 0;
+  color: #222;
+}
+
+.meta {
+  font-size: 12px;
+  color: #777;
+}
+
+.time {
+  font-size: 12px;
+  color: #999;
+}
+
+/* STARS */
+.stars {
+  color: #f4a261;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* TEXT */
+.review-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+}
